@@ -1,0 +1,23 @@
+{
+  "screen": "molecules",
+  "w": 480,
+  "h": 480,
+  "screen_bg": "#121315",
+  "font": "fonts/DejaVuSans.ttf",
+  "default_font_size": 16,
+  "swipe": false,
+  "objects": [
+    {
+      "type": "image",
+      "parent": -1,
+      "name": "screen",
+      "bind": "screen",
+      "x": 0,
+      "y": 0,
+      "w": 480,
+      "h": 480,
+      "image": "screen_placeholder.png",
+      "codec": "lossless"
+    }
+  ]
+}

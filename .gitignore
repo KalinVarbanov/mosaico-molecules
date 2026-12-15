@@ -1,0 +1,65 @@
+# Build outputs and downloaded dependencies
+build/
+build_*/
+build-*/
+cmake-build-*/
+managed_components/
+/dependencies.lock
+sdkconfig
+sdkconfig.old
+sdkconfig.backup
+sdkconfig.local.defaults
+compile_commands.json
+CMakeFiles/
+CMakeCache.txt
+.ninja_*
+*.o
+*.obj
+*.elf
+*.map
+*.irisfw
+
+# Local runtimes and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.codex-runs/
+*.log
+*.tmp
+
+# Local credentials (example configuration remains versioned)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Keep sdkconfig*.defaults, idf_component.yml and source assets versioned.
+
+# Device gateway state (screenshots, coredumps)
+.gateway/
+
+# Release bundles are published
+!release/*.irisfw
+
+# Host render test output and PubChem download cache
+components/app_molecules/test/out/
+components/app_molecules/test/*.exe
+components/app_moldata/tools/pubchem/pubchem_cache/
+components/app_moldata/tools/pubchem/__pycache__/
+
+# IDEA Center package: large CJK source font (see tools/ideas/README.md)
+tools/ideas/fonts/*.otf
