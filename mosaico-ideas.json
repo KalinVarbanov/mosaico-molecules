@@ -1,0 +1,51 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Molecules",
+    "content_type": "software",
+    "category_id": 30,
+    "tags": [
+      "education",
+      "chemistry",
+      "science",
+      "molecules",
+      "3d"
+    ],
+    "external_links": [
+      {
+        "label": "Source code",
+        "url": "https://github.com/KalinVarbanov/mosaico-molecules",
+        "platform": "github"
+      }
+    ]
+  },
+  "firmware": "release/molecules-1.0.0.irisfw",
+  "website": {
+    "readme": "release/ideas/content.md",
+    "changelog": "CHANGELOG.md",
+    "covers": [
+      "release/images/cover.jpg",
+      "release/images/02_catalog.png",
+      "release/images/03_views.png",
+      "release/images/04_turn.png",
+      "release/images/05_facts.png"
+    ]
+  },
+  "device": {
+    "default_locale": "en",
+    "presentations": {
+      "en": {
+        "name": "Molecules",
+        "description": "57 everyday molecules in 3D: hormones, food, medicines, drugs and gases. Turn them with a finger or by tilting the board, pick one of five views and swipe up for what it does, how it is built and who found it.",
+        "font": "components/app_molecules/ui/fonts/DejaVuSans.ttf",
+        "icon": "release/images/icon_64.png"
+      },
+      "zh-CN": {
+        "name": "Molecules\n分子图鉴",
+        "description": "57种日常分子的3D模型：激素、食物、\n药物、致幻物质和气体。用手指拖动\n或倾斜设备即可旋转，五种显示方式，\n上滑查看作用、结构和发现历史。",
+        "font": "tools/ideas/fonts/SourceHanSansSC-Normal.otf",
+        "icon": "release/images/icon_64.png"
+      }
+    }
+  }
+}
