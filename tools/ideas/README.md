@@ -35,4 +35,7 @@ python mosaico.py project upload projects/molecules/build/ideas/molecules-<versi
 
 ## Status
 
-- 1.0.0: not uploaded yet.
+- 1.0.0: uploaded with `--create` on 2026-12-15 as draft `public_id`
+  **SLHpmSTRe8ek** (package SHA-256 `77c4ecb8…f209`). Fixes before submission:
+  rebuild the ZIP and upload with `--update SLHpmSTRe8ek`. Add the GitHub link in
+  the web Edit form (the server ignores `external_links`), then submit.
